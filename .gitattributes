@@ -1,0 +1,8 @@
+* text=auto
+*.cmd text eol=crlf
+*.zip binary
+*.png binary
+*.jpg binary
+*.webp binary
+Cuoc-chien-9x16.html -text
+
